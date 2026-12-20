@@ -1,0 +1,12 @@
+{
+  "coordinateSystem": "12500x12500",
+  "description": "Only verified outlines should be added; no fabricated biome geometry.",
+  "layers": {
+    "biomes": [],
+    "subregions": [],
+    "states": [],
+    "roads": [],
+    "cities": [],
+    "safe": []
+  }
+}
