@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "draft",
-  "description": "Shared stable IDs; no unverified mapping to SVG contours.",
+  "description": "IDs anchored to existing numbered SVG markers; outlines, names, creature distributions not verified.",
   "idFormats": {
     "biome": "BIO-0001",
     "subregion": "REG-0001",
@@ -9,11 +9,2773 @@
     "state": "STATE-0001",
     "species": "SPEC-0001"
   },
-  "records": [],
-  "relations": [],
+  "records": [
+    {
+      "id": "BIO-01",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-02",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-03",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-04",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-05",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-06",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-07",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-08",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-09",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-10",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-11",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-12",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-13",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-14",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-15",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-16",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-17",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-18",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "BIO-19",
+      "type": "biome",
+      "status": "unverified"
+    },
+    {
+      "id": "REG-0101",
+      "mapMarker": "z01-01",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0102",
+      "mapMarker": "z01-02",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0103",
+      "mapMarker": "z01-03",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0104",
+      "mapMarker": "z01-04",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0105",
+      "mapMarker": "z01-05",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0106",
+      "mapMarker": "z01-06",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0107",
+      "mapMarker": "z01-07",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0108",
+      "mapMarker": "z01-08",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0109",
+      "mapMarker": "z01-09",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0110",
+      "mapMarker": "z01-10",
+      "biomeId": "BIO-01",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0201",
+      "mapMarker": "z02-01",
+      "biomeId": "BIO-02",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0202",
+      "mapMarker": "z02-02",
+      "biomeId": "BIO-02",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0203",
+      "mapMarker": "z02-03",
+      "biomeId": "BIO-02",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0204",
+      "mapMarker": "z02-04",
+      "biomeId": "BIO-02",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0205",
+      "mapMarker": "z02-05",
+      "biomeId": "BIO-02",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0301",
+      "mapMarker": "z03-01",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0302",
+      "mapMarker": "z03-02",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0303",
+      "mapMarker": "z03-03",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0304",
+      "mapMarker": "z03-04",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0305",
+      "mapMarker": "z03-05",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0306",
+      "mapMarker": "z03-06",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0307",
+      "mapMarker": "z03-07",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0308",
+      "mapMarker": "z03-08",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0309",
+      "mapMarker": "z03-09",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0310",
+      "mapMarker": "z03-10",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0311",
+      "mapMarker": "z03-11",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0312",
+      "mapMarker": "z03-12",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0313",
+      "mapMarker": "z03-13",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0314",
+      "mapMarker": "z03-14",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0315",
+      "mapMarker": "z03-15",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0316",
+      "mapMarker": "z03-16",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0317",
+      "mapMarker": "z03-17",
+      "biomeId": "BIO-03",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0401",
+      "mapMarker": "z04-01",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0402",
+      "mapMarker": "z04-02",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0403",
+      "mapMarker": "z04-03",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0404",
+      "mapMarker": "z04-04",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0405",
+      "mapMarker": "z04-05",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0406",
+      "mapMarker": "z04-06",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0407",
+      "mapMarker": "z04-07",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0408",
+      "mapMarker": "z04-08",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0409",
+      "mapMarker": "z04-09",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0410",
+      "mapMarker": "z04-10",
+      "biomeId": "BIO-04",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0501",
+      "mapMarker": "z05-01",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0502",
+      "mapMarker": "z05-02",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0503",
+      "mapMarker": "z05-03",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0504",
+      "mapMarker": "z05-04",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0505",
+      "mapMarker": "z05-05",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0506",
+      "mapMarker": "z05-06",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0507",
+      "mapMarker": "z05-07",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0508",
+      "mapMarker": "z05-08",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0509",
+      "mapMarker": "z05-09",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0510",
+      "mapMarker": "z05-10",
+      "biomeId": "BIO-05",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0601",
+      "mapMarker": "z06-01",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0602",
+      "mapMarker": "z06-02",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0603",
+      "mapMarker": "z06-03",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0604",
+      "mapMarker": "z06-04",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0605",
+      "mapMarker": "z06-05",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0606",
+      "mapMarker": "z06-06",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0607",
+      "mapMarker": "z06-07",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0608",
+      "mapMarker": "z06-08",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0609",
+      "mapMarker": "z06-09",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0610",
+      "mapMarker": "z06-10",
+      "biomeId": "BIO-06",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0701",
+      "mapMarker": "z07-01",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0702",
+      "mapMarker": "z07-02",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0703",
+      "mapMarker": "z07-03",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0704",
+      "mapMarker": "z07-04",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0705",
+      "mapMarker": "z07-05",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0706",
+      "mapMarker": "z07-06",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0707",
+      "mapMarker": "z07-07",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0708",
+      "mapMarker": "z07-08",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0709",
+      "mapMarker": "z07-09",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0710",
+      "mapMarker": "z07-10",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0711",
+      "mapMarker": "z07-11",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0712",
+      "mapMarker": "z07-12",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0713",
+      "mapMarker": "z07-13",
+      "biomeId": "BIO-07",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0801",
+      "mapMarker": "z08-01",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0802",
+      "mapMarker": "z08-02",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0803",
+      "mapMarker": "z08-03",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0804",
+      "mapMarker": "z08-04",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0805",
+      "mapMarker": "z08-05",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0806",
+      "mapMarker": "z08-06",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0807",
+      "mapMarker": "z08-07",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0808",
+      "mapMarker": "z08-08",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0809",
+      "mapMarker": "z08-09",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0810",
+      "mapMarker": "z08-10",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0811",
+      "mapMarker": "z08-11",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0812",
+      "mapMarker": "z08-12",
+      "biomeId": "BIO-08",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0901",
+      "mapMarker": "z09-01",
+      "biomeId": "BIO-09",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0902",
+      "mapMarker": "z09-02",
+      "biomeId": "BIO-09",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0903",
+      "mapMarker": "z09-03",
+      "biomeId": "BIO-09",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0904",
+      "mapMarker": "z09-04",
+      "biomeId": "BIO-09",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0905",
+      "mapMarker": "z09-05",
+      "biomeId": "BIO-09",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-0906",
+      "mapMarker": "z09-06",
+      "biomeId": "BIO-09",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1001",
+      "mapMarker": "z10-01",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1002",
+      "mapMarker": "z10-02",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1003",
+      "mapMarker": "z10-03",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1004",
+      "mapMarker": "z10-04",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1005",
+      "mapMarker": "z10-05",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1006",
+      "mapMarker": "z10-06",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1007",
+      "mapMarker": "z10-07",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1008",
+      "mapMarker": "z10-08",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1009",
+      "mapMarker": "z10-09",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1010",
+      "mapMarker": "z10-10",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1011",
+      "mapMarker": "z10-11",
+      "biomeId": "BIO-10",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1101",
+      "mapMarker": "z11-01",
+      "biomeId": "BIO-11",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1102",
+      "mapMarker": "z11-02",
+      "biomeId": "BIO-11",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1103",
+      "mapMarker": "z11-03",
+      "biomeId": "BIO-11",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1104",
+      "mapMarker": "z11-04",
+      "biomeId": "BIO-11",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1105",
+      "mapMarker": "z11-05",
+      "biomeId": "BIO-11",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1201",
+      "mapMarker": "z12-01",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1202",
+      "mapMarker": "z12-02",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1203",
+      "mapMarker": "z12-03",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1204",
+      "mapMarker": "z12-04",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1205",
+      "mapMarker": "z12-05",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1206",
+      "mapMarker": "z12-06",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1207",
+      "mapMarker": "z12-07",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1208",
+      "mapMarker": "z12-08",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1209",
+      "mapMarker": "z12-09",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1210",
+      "mapMarker": "z12-10",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1211",
+      "mapMarker": "z12-11",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1212",
+      "mapMarker": "z12-12",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1213",
+      "mapMarker": "z12-13",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1214",
+      "mapMarker": "z12-14",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1215",
+      "mapMarker": "z12-15",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1216",
+      "mapMarker": "z12-16",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1217",
+      "mapMarker": "z12-17",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1218",
+      "mapMarker": "z12-18",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1219",
+      "mapMarker": "z12-19",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1220",
+      "mapMarker": "z12-20",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1221",
+      "mapMarker": "z12-21",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1222",
+      "mapMarker": "z12-22",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1223",
+      "mapMarker": "z12-23",
+      "biomeId": "BIO-12",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1301",
+      "mapMarker": "z13-01",
+      "biomeId": "BIO-13",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1302",
+      "mapMarker": "z13-02",
+      "biomeId": "BIO-13",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1303",
+      "mapMarker": "z13-03",
+      "biomeId": "BIO-13",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1304",
+      "mapMarker": "z13-04",
+      "biomeId": "BIO-13",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1401",
+      "mapMarker": "z14-01",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1402",
+      "mapMarker": "z14-02",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1403",
+      "mapMarker": "z14-03",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1404",
+      "mapMarker": "z14-04",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1405",
+      "mapMarker": "z14-05",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1406",
+      "mapMarker": "z14-06",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1407",
+      "mapMarker": "z14-07",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1408",
+      "mapMarker": "z14-08",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1409",
+      "mapMarker": "z14-09",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1410",
+      "mapMarker": "z14-10",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1411",
+      "mapMarker": "z14-11",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1412",
+      "mapMarker": "z14-12",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1413",
+      "mapMarker": "z14-13",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1414",
+      "mapMarker": "z14-14",
+      "biomeId": "BIO-14",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1501",
+      "mapMarker": "z15-01",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1502",
+      "mapMarker": "z15-02",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1503",
+      "mapMarker": "z15-03",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1504",
+      "mapMarker": "z15-04",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1505",
+      "mapMarker": "z15-05",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1506",
+      "mapMarker": "z15-06",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1507",
+      "mapMarker": "z15-07",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1508",
+      "mapMarker": "z15-08",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1509",
+      "mapMarker": "z15-09",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1510",
+      "mapMarker": "z15-10",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1511",
+      "mapMarker": "z15-11",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1512",
+      "mapMarker": "z15-12",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1513",
+      "mapMarker": "z15-13",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1514",
+      "mapMarker": "z15-14",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1515",
+      "mapMarker": "z15-15",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1516",
+      "mapMarker": "z15-16",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1517",
+      "mapMarker": "z15-17",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1518",
+      "mapMarker": "z15-18",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1519",
+      "mapMarker": "z15-19",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1520",
+      "mapMarker": "z15-20",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1521",
+      "mapMarker": "z15-21",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1522",
+      "mapMarker": "z15-22",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1523",
+      "mapMarker": "z15-23",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1524",
+      "mapMarker": "z15-24",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1525",
+      "mapMarker": "z15-25",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1526",
+      "mapMarker": "z15-26",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1527",
+      "mapMarker": "z15-27",
+      "biomeId": "BIO-15",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1601",
+      "mapMarker": "z16-01",
+      "biomeId": "BIO-16",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1602",
+      "mapMarker": "z16-02",
+      "biomeId": "BIO-16",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1603",
+      "mapMarker": "z16-03",
+      "biomeId": "BIO-16",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1604",
+      "mapMarker": "z16-04",
+      "biomeId": "BIO-16",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1605",
+      "mapMarker": "z16-05",
+      "biomeId": "BIO-16",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1606",
+      "mapMarker": "z16-06",
+      "biomeId": "BIO-16",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1607",
+      "mapMarker": "z16-07",
+      "biomeId": "BIO-16",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1701",
+      "mapMarker": "z17-01",
+      "biomeId": "BIO-17",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1702",
+      "mapMarker": "z17-02",
+      "biomeId": "BIO-17",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1703",
+      "mapMarker": "z17-03",
+      "biomeId": "BIO-17",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1704",
+      "mapMarker": "z17-04",
+      "biomeId": "BIO-17",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1705",
+      "mapMarker": "z17-05",
+      "biomeId": "BIO-17",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1706",
+      "mapMarker": "z17-06",
+      "biomeId": "BIO-17",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1707",
+      "mapMarker": "z17-07",
+      "biomeId": "BIO-17",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1708",
+      "mapMarker": "z17-08",
+      "biomeId": "BIO-17",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1801",
+      "mapMarker": "z18-01",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1802",
+      "mapMarker": "z18-02",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1803",
+      "mapMarker": "z18-03",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1804",
+      "mapMarker": "z18-04",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1805",
+      "mapMarker": "z18-05",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1806",
+      "mapMarker": "z18-06",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1807",
+      "mapMarker": "z18-07",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1808",
+      "mapMarker": "z18-08",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1809",
+      "mapMarker": "z18-09",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1810",
+      "mapMarker": "z18-10",
+      "biomeId": "BIO-18",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1901",
+      "mapMarker": "z19-01",
+      "biomeId": "BIO-19",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1902",
+      "mapMarker": "z19-02",
+      "biomeId": "BIO-19",
+      "status": "unverified",
+      "type": "subregion"
+    },
+    {
+      "id": "REG-1903",
+      "mapMarker": "z19-03",
+      "biomeId": "BIO-19",
+      "status": "unverified",
+      "type": "subregion"
+    }
+  ],
+  "relations": [
+    {
+      "from": "REG-0101",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0102",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0103",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0104",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0105",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0106",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0107",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0108",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0109",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0110",
+      "to": "BIO-01",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0201",
+      "to": "BIO-02",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0202",
+      "to": "BIO-02",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0203",
+      "to": "BIO-02",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0204",
+      "to": "BIO-02",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0205",
+      "to": "BIO-02",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0301",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0302",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0303",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0304",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0305",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0306",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0307",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0308",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0309",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0310",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0311",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0312",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0313",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0314",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0315",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0316",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0317",
+      "to": "BIO-03",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0401",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0402",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0403",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0404",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0405",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0406",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0407",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0408",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0409",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0410",
+      "to": "BIO-04",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0501",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0502",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0503",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0504",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0505",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0506",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0507",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0508",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0509",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0510",
+      "to": "BIO-05",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0601",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0602",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0603",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0604",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0605",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0606",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0607",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0608",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0609",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0610",
+      "to": "BIO-06",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0701",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0702",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0703",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0704",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0705",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0706",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0707",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0708",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0709",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0710",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0711",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0712",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0713",
+      "to": "BIO-07",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0801",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0802",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0803",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0804",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0805",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0806",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0807",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0808",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0809",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0810",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0811",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0812",
+      "to": "BIO-08",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0901",
+      "to": "BIO-09",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0902",
+      "to": "BIO-09",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0903",
+      "to": "BIO-09",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0904",
+      "to": "BIO-09",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0905",
+      "to": "BIO-09",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-0906",
+      "to": "BIO-09",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1001",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1002",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1003",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1004",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1005",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1006",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1007",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1008",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1009",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1010",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1011",
+      "to": "BIO-10",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1101",
+      "to": "BIO-11",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1102",
+      "to": "BIO-11",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1103",
+      "to": "BIO-11",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1104",
+      "to": "BIO-11",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1105",
+      "to": "BIO-11",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1201",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1202",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1203",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1204",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1205",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1206",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1207",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1208",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1209",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1210",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1211",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1212",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1213",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1214",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1215",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1216",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1217",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1218",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1219",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1220",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1221",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1222",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1223",
+      "to": "BIO-12",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1301",
+      "to": "BIO-13",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1302",
+      "to": "BIO-13",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1303",
+      "to": "BIO-13",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1304",
+      "to": "BIO-13",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1401",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1402",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1403",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1404",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1405",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1406",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1407",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1408",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1409",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1410",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1411",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1412",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1413",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1414",
+      "to": "BIO-14",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1501",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1502",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1503",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1504",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1505",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1506",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1507",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1508",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1509",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1510",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1511",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1512",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1513",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1514",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1515",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1516",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1517",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1518",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1519",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1520",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1521",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1522",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1523",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1524",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1525",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1526",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1527",
+      "to": "BIO-15",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1601",
+      "to": "BIO-16",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1602",
+      "to": "BIO-16",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1603",
+      "to": "BIO-16",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1604",
+      "to": "BIO-16",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1605",
+      "to": "BIO-16",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1606",
+      "to": "BIO-16",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1607",
+      "to": "BIO-16",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1701",
+      "to": "BIO-17",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1702",
+      "to": "BIO-17",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1703",
+      "to": "BIO-17",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1704",
+      "to": "BIO-17",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1705",
+      "to": "BIO-17",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1706",
+      "to": "BIO-17",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1707",
+      "to": "BIO-17",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1708",
+      "to": "BIO-17",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1801",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1802",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1803",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1804",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1805",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1806",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1807",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1808",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1809",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1810",
+      "to": "BIO-18",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1901",
+      "to": "BIO-19",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1902",
+      "to": "BIO-19",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    },
+    {
+      "from": "REG-1903",
+      "to": "BIO-19",
+      "type": "part_of",
+      "status": "derived_from_marker"
+    }
+  ],
   "notes": [
-    "IDs never change after assignment.",
-    "Map shape references use SVG element id or data-entity-id.",
-    "Do not publish private lore or internal documentation."
+    "BIO-NN and REG-NNMM are derived from pre-existing SVG label IDs zNN-MM.",
+    "Markers are clickable; this does not assert verified territory polygons.",
+    "No species or private lore are published."
   ]
 }
