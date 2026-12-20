@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "description": "Shared stable IDs; no unverified mapping to SVG contours.",
+  "idFormats": {
+    "biome": "BIO-0001",
+    "subregion": "REG-0001",
+    "city": "CITY-0001",
+    "state": "STATE-0001",
+    "species": "SPEC-0001"
+  },
+  "records": [],
+  "relations": [],
+  "notes": [
+    "IDs never change after assignment.",
+    "Map shape references use SVG element id or data-entity-id.",
+    "Do not publish private lore or internal documentation."
+  ]
+}
