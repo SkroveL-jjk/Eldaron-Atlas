@@ -1,48 +1,7 @@
 {
   "schemaVersion": 1,
-  "status": "demo",
-  "description": "ДЕМОНСТРАЦИЯ: все виды вымышлены для тестирования первой подобласти REG-0101, не канон мира.",
-  "species": [
-    {
-      "id": "SPEC-0001",
-      "name": "Лесной сторожок",
-      "category": "neutral",
-      "status": "demo",
-      "description": "Тестовый небольшой лесной обитатель."
-    },
-    {
-      "id": "SPEC-0002",
-      "name": "Мшистый скиталец",
-      "category": "hostile",
-      "status": "demo",
-      "description": "Тестовый противник для проверки карточки."
-    },
-    {
-      "id": "SPEC-0003",
-      "name": "Светляк-путеводник",
-      "category": "peaceful",
-      "status": "demo",
-      "description": "Тестовое мирное существо."
-    }
-  ],
-  "habitats": [
-    {
-      "speciesId": "SPEC-0001",
-      "regionId": "REG-0101",
-      "role": "resident",
-      "status": "demo"
-    },
-    {
-      "speciesId": "SPEC-0002",
-      "regionId": "REG-0101",
-      "role": "resident",
-      "status": "demo"
-    },
-    {
-      "speciesId": "SPEC-0003",
-      "regionId": "REG-0101",
-      "role": "resident",
-      "status": "demo"
-    }
-  ]
+  "status": "draft",
+  "description": "Public-only species and habitat links; no species approved for publication yet.",
+  "species": [],
+  "habitats": []
 }
