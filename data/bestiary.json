@@ -1,7 +1,153 @@
 {
   "schemaVersion": 1,
   "status": "draft",
-  "description": "Public-only species and habitat links; no species approved for publication yet.",
-  "species": [],
-  "habitats": []
+  "description": "Текстовый бестиарий REG-1207. Публикация после ревью PR; без закрытых игровых параметров и таблиц добычи.",
+  "species": [
+    {
+      "id": "SPEC-R1207-01",
+      "slug": "ordinary-mountain-goat",
+      "name": "Обычный горный козёл",
+      "category": "peaceful",
+      "status": "approved",
+      "rarity": "Частый",
+      "temperament": "Мирный",
+      "group": "3–5",
+      "habitat": "Горные уступы и возвышенности",
+      "description": "Крепкое горное животное с густой шерстью на груди, бородкой и загнутыми рогами. Держится стадами на возвышенностях и избегает опасности."
+    },
+    {
+      "id": "SPEC-R1207-02",
+      "slug": "giant-mountain-goat",
+      "name": "Гигантский горный козёл",
+      "category": "hostile",
+      "status": "approved",
+      "rarity": "Редкий",
+      "temperament": "Территориальный",
+      "group": "1 рядом со стадом",
+      "habitat": "Горные уступы рядом со стадами",
+      "description": "Массивный козёл с тяжёлыми плечами и закрученными рогами. Охраняет стадо обычных горных козлов и отбрасывает нарушителей ударом с разбега."
+    },
+    {
+      "id": "SPEC-R1207-03",
+      "slug": "desert-tortoise",
+      "name": "Пустынная черепаха",
+      "category": "neutral",
+      "status": "approved",
+      "rarity": "Умеренный",
+      "temperament": "Оборонительный",
+      "group": "1",
+      "habitat": "Каменистые и песчаные низины",
+      "description": "Тяжёлая черепаха с песочно-каменным панцирем и массивными лапами. При угрозе скрывается в панцире, при нападении кусается."
+    },
+    {
+      "id": "SPEC-R1207-04",
+      "slug": "ordinary-vulture",
+      "name": "Обычный стервятник",
+      "category": "hostile",
+      "status": "approved",
+      "rarity": "Частый",
+      "temperament": "Территориальный",
+      "group": "2–3",
+      "habitat": "Скальные уступы и гнёзда",
+      "description": "Птица с длинной шеей, крючковатым клювом и широкими тёмными крыльями. Защищает гнездо предупреждением и пикирующим ударом."
+    },
+    {
+      "id": "SPEC-R1207-05",
+      "slug": "giant-vulture",
+      "name": "Гигантский стервятник",
+      "category": "hostile",
+      "status": "approved",
+      "rarity": "Редкий",
+      "temperament": "Хищный",
+      "group": "1",
+      "habitat": "Высокие скалы и каньоны",
+      "description": "Огромная хищная птица с мощным клювом и когтями. Выбирает ослабленную добычу и атакует пикированием."
+    },
+    {
+      "id": "SPEC-R1207-06",
+      "slug": "giant-scorpion",
+      "name": "Гигантский скорпион",
+      "category": "hostile",
+      "status": "approved",
+      "rarity": "Умеренный",
+      "temperament": "Территориальный",
+      "group": "3–5",
+      "habitat": "Каменистые сухие участки",
+      "description": "Членистый хищник с тяжёлыми клешнями и загнутым хвостом. Удерживает добычу клешнями и жалит ядом."
+    },
+    {
+      "id": "SPEC-R1207-07",
+      "slug": "manticore",
+      "name": "Мантикора",
+      "category": "hostile",
+      "status": "approved",
+      "rarity": "Редкий",
+      "temperament": "Хищный",
+      "group": "1",
+      "habitat": "Скальные районы и пустоши",
+      "description": "Хищник с кошачьим телом, гривой, перепончатыми крыльями и хвостом с шипами. Атакует когтями и шипами, совершает стремительные рывки."
+    },
+    {
+      "id": "SPEC-R1207-08",
+      "slug": "steppe-drake",
+      "name": "Степной дрейк",
+      "category": "hostile",
+      "status": "approved",
+      "rarity": "Очень редкий",
+      "temperament": "Хищный",
+      "group": "1",
+      "habitat": "Сухие плато и уступы",
+      "description": "Поджарый драконоподобный хищник с вытянутой шеей и длинным хвостом. Бросается на врага и наносит размашистые удары хвостом."
+    },
+    {
+      "id": "SPEC-R1207-09",
+      "slug": "desert-drake",
+      "name": "Пустынный дрейк",
+      "category": "hostile",
+      "status": "approved",
+      "rarity": "Очень редкий",
+      "temperament": "Хищный",
+      "group": "1",
+      "habitat": "Песчаные пустоши",
+      "description": "Мощный драконоподобный зверь с песочной чешуёй и рыжим гребнем. Поднимает пыль, вызывает порывы ветра и атакует пикированием."
+    }
+  ],
+  "habitats": [
+    {
+      "speciesId": "SPEC-R1207-01",
+      "regionId": "REG-1207"
+    },
+    {
+      "speciesId": "SPEC-R1207-02",
+      "regionId": "REG-1207"
+    },
+    {
+      "speciesId": "SPEC-R1207-03",
+      "regionId": "REG-1207"
+    },
+    {
+      "speciesId": "SPEC-R1207-04",
+      "regionId": "REG-1207"
+    },
+    {
+      "speciesId": "SPEC-R1207-05",
+      "regionId": "REG-1207"
+    },
+    {
+      "speciesId": "SPEC-R1207-06",
+      "regionId": "REG-1207"
+    },
+    {
+      "speciesId": "SPEC-R1207-07",
+      "regionId": "REG-1207"
+    },
+    {
+      "speciesId": "SPEC-R1207-08",
+      "regionId": "REG-1207"
+    },
+    {
+      "speciesId": "SPEC-R1207-09",
+      "regionId": "REG-1207"
+    }
+  ]
 }
